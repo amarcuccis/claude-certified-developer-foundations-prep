@@ -4,9 +4,10 @@ An independent, browser-based exam-preparation app for the Claude Certified Deve
 
 ## What it includes
 
-- Original scenario-based practice questions across eight study areas, with answer explanations.
-- A 70-question, 120-minute mock session, plus shorter untimed sessions by topic.
-- Immediate feedback in practice mode; full answer review and topic breakdown after each session.
+- 81 original scenario-based practice questions across nine study areas, each with an explanation.
+- A 70-question, 120-minute timed mock that draws from all areas; explanations appear after submission.
+- Shorter untimed sessions by topic, with immediate feedback after each answer.
+- Answer review and a per-topic breakdown after every session.
 - Missed-question review, a 14-day study checklist, concept flashcards, and a source library.
 - Progress is saved in browser `localStorage`. Nothing is sent to a server.
 
