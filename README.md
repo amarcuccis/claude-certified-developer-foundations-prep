@@ -1,24 +1,21 @@
 # Claude Certified Developer – Foundations Prep
 
-An independent, browser-based exam-preparation app for the Claude Certified Developer – Foundations certification. Open `index.html` in a modern browser. No build step, account, API key, or server is required.
+An independent, browser-based exam-preparation app for the Claude Certified Developer – Foundations certification, aligned to **Exam Guide v1.1 (exams from 7 December 2026)**.
+
+Live app: https://amarcuccis.github.io/claude-certified-developer-foundations-prep/
 
 ## What it includes
 
-- 81 original scenario-based practice questions across nine study areas, each with an explanation.
-- A 70-question, 120-minute timed mock that draws from all areas; explanations appear after submission.
-- Shorter untimed sessions by topic, with immediate feedback after each answer.
-- Answer review and a per-topic breakdown after every session.
-- Missed-question review, a 14-day study checklist, concept flashcards, and a source library.
+- 70 original scenario-based questions across the 8 v1.1 domains (D1 Agents and Workflows, D2 Applications and Integration, D3 Claude Code, D4 Eval, Testing, and Debugging, D5 Model Selection and Optimization, D6 Prompt and Context Engineering, D7 Security and Safety, D8 Tools and MCP), each with an explanation.
+- Answer options are shuffled once per page load, so the correct letter is not predictable.
+- A 70-question, 120-minute timed mock with per-domain results after submission.
+- Shorter untimed sessions by domain, with immediate feedback.
+- Missed-question review, a 14-day study checklist, flashcards, and a source library.
 - Progress is saved in browser `localStorage`. Nothing is sent to a server.
 
 ## Sources
 
-The in-app source library links to:
-
-- Official: the Claude Certified Developer – Foundations Exam Guide (PDF), Claude API docs, Claude Code docs, and the MCP docs.
-- Unofficial community projects: vkorost/claude-certified-developer-guide, EnkrateiaLucca/claude-dev-cert-prep, haripatel-mobio/CCDV-F-Practice-Exam, preporato/claude-certification-guide, and gwythyr/ccdv-practice-exam.
-
-The app does not reproduce community question banks. Its questions are original and written to match the exam's objectives. Verify version-sensitive facts against current official documentation and the currently effective exam guide.
+The in-app source library links to the official v1.1 exam guide and the Claude, Claude Code, and MCP documentation, plus community projects. The app does not reproduce community or official question banks; its questions are original.
 
 ## Disclaimer
 
