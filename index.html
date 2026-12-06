@@ -230,7 +230,7 @@ function move(n){session.index=Math.max(0,Math.min(session.ids.length-1,session.
 function flagQuestion(i){session.flags=session.flags.includes(i)?session.flags.filter(x=>x!==i):[...session.flags,i];render()}
 function answerMarkup(i,interactive){
   const q=BANK[i],cp=correctPos(i),got=session.answers[i]||[],multi=q[3].length>1;
-  const reveal=session.ended||(!session.review&&!session.timed&&got.length>0);
+  const reveal=session.ended||(!session.review&&!session.timed&&got.length>=q[3].length);
   return `<div class="options">${q[2].map((o,j)=>{let cls="option";if(got.includes(j))cls+=" selected";if(reveal&&cp.includes(j))cls+=" correct";else if(reveal&&got.includes(j))cls+=" incorrect";return `<label class="${cls}"><input type="${multi?"checkbox":"radio"}" name="q${i}" ${got.includes(j)?"checked":""} ${session.ended||!interactive?"disabled":""} onchange="toggleAnswer(${i},${j},${multi})"><span><b>${L(j)}.</b> ${esc(o)}</span></label>`}).join("")}</div>${reveal?`<div class="feedback ${isRight(i)?"good":"bad"}"><b>${isRight(i)?"Correct":"Review this one"}</b><p>${esc(q[4])}</p><span class="pill">Answer: ${cp.slice().sort((a,b)=>a-b).map(L).join(", ")}</span></div>`:""}`;
 }
 function renderQuestion(){
